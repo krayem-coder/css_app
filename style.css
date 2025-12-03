@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+}
+
+header {
+  background-color: rgb(29, 29, 29);
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+/* Profile Section */
+
+.profile {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.profile img {
+  width: 150px;
+  border-radius: 10px;
+}
+
+/* Hobbies section */
+
+.hobbies {
+  background-color: rgb(199, 199, 199);
+  padding: 15px;
+}
+
+.hobbies h3 {
+  text-align: center;
+}
+
+.hobbies ul {
+  width: 200px;
+  margin: 0 auto;
+}
+
+.more {
+  text-align: center;
+  padding: 20px;
+}
+
+.more p {
+  font-weight: bold;
+}
+
+.more a {
+  text-decoration: none;
+  background-color: rgb(38, 38, 38);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background-color: rgb(18, 18, 18);
+  padding: 20px;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+}
